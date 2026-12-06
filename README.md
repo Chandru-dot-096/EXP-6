@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:CHANDRU M| | **Reg. No.:26016986 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:05/12/2026 | | **Batch / Section:** | |
 
 ---
 
